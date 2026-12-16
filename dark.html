@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fafaf8;color:#182b3a;font:16px/1.7 system-ui,sans-serif;--line:#dce2e5;--card:#fff;--accent:#245d83;--muted:#526575;--soft:#edf3f6}body.dark{background:#101820;color:#e7edf4;--line:#344453;--card:#19252f;--accent:#9bd3fa;--muted:#b4c3d1;--soft:#202f3d}a{color:var(--accent)}header,main,footer{max-width:1100px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line)}nav{display:flex;gap:16px;flex-wrap:wrap}nav a{text-decoration:none}h1,h2{font-family:Georgia,serif;line-height:1.2}h1{font-size:clamp(38px,6vw,64px);margin:12px 0}h2{font-size:32px}h3{line-height:1.35}p{color:var(--muted)}section{padding:34px 0;border-bottom:1px solid var(--line)}.hero{display:grid;grid-template-columns:2fr 1fr;align-items:center;gap:48px;padding:65px 0}.portrait{width:100%;max-width:300px;justify-self:center;border-radius:50%}.eyebrow{letter-spacing:.15em;text-transform:uppercase;font-size:12px;color:var(--accent);font-weight:700}.button,button{display:inline-block;padding:10px 16px;border:1px solid var(--accent);border-radius:6px;background:var(--card);color:var(--accent);text-decoration:none;font:inherit;cursor:pointer}.primary{background:#245d83;color:white}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}.card{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:22px}.featured{background:var(--soft);padding:30px;border-radius:12px}.thumb{width:100%;height:180px;object-fit:contain;background:white;border-radius:5px}.tags span{display:inline-block;background:var(--soft);padding:5px 12px;margin:4px;border-radius:4px}.gallery img{width:100%;height:220px;object-fit:contain;background:white}.gallery figure{margin:0}footer{color:var(--muted);font-size:14px}a:focus-visible,button:focus-visible{outline:3px solid #c58a30;outline-offset:4px}@media(max-width:650px){.hero{grid-template-columns:1fr;gap:20px;padding:30px 0}.portrait{max-width:190px;grid-row:1}header,main,footer{padding:18px}}
+.project-cover{display:block;height:auto;aspect-ratio:16/9;object-fit:cover;background:#071c2b;border-radius:7px}.cover-note,.project-hero figcaption{display:block;color:var(--muted);font-size:12px;margin:7px 0 14px}.featured .card{display:flow-root}.featured .project-cover{max-width:720px}.project-hero{margin:24px 0 12px;max-width:850px}.project-hero img{display:block;width:100%;height:auto;border-radius:10px}.grid:not(.gallery) .card{display:flex;flex-direction:column}.grid:not(.gallery) .card>a:last-child{margin-top:auto}.grid:not(.gallery) .card h3{margin:10px 0 0}
+
+.report-summary{max-width:850px}.report-frame{width:100%;height:clamp(440px,80vh,1000px);border:1px solid var(--line);border-radius:8px;background:white}.full-report .button{margin:0 8px 8px 0}
+
+/* V5 professional credentials */
+.credential-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.credential-stats div{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:16px;color:var(--muted);font-size:14px}.credential-stats strong{display:block;font-size:clamp(19px,3vw,28px);color:var(--accent)}.certificate-thumb{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:6px;margin-bottom:16px}.credential-card .credential-meta{font-size:13px;margin:8px 0}.credential-card .button{text-align:center;margin-top:auto}.credential-actions{display:flex;flex-wrap:wrap;gap:8px}.credential-courses{padding-left:32px}.credential-courses li{padding:12px 8px;border-bottom:1px solid var(--line)}.credential-courses li::marker{color:var(--accent);font-weight:700}.certificate-full{display:block;width:100%;max-width:850px;height:auto;border:1px solid var(--line);border-radius:8px;margin:20px 0}.certificate-frame{height:clamp(400px,75vh,850px)}@media(max-width:480px){.credential-stats{grid-template-columns:1fr}.credential-stats div{padding:12px}}
+
+/* V5.1 credential layout fix */
+#credentials .grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+#credentials .credential-card{min-width:0;overflow:hidden;display:flex;flex-direction:column}
+#credentials .credential-card>a:first-child{display:block;width:100%;min-width:0;overflow:hidden;margin:0 0 16px}
+#credentials img.certificate-thumb{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;margin:0;background:#fff}
+#credentials .credential-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#credentials .credential-stats>div{min-width:0;overflow-wrap:anywhere}
+#credentials .credential-card .button{margin-top:auto;text-align:center}
+@media(max-width:850px){#credentials .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){#credentials .grid,#credentials .credential-stats{grid-template-columns:minmax(0,1fr)}}
+
+/* V6 responsive skill panels */
+.skill-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px}.campus-gallery img{height:auto;max-height:480px;object-fit:contain}.campus-gallery figcaption{margin-top:12px}.campus-logo{width:64px;height:64px;object-fit:contain}.module-list dt{font-weight:700;color:var(--accent)}.module-list dd{margin:0 0 12px;color:var(--muted)}@media(max-width:650px){.skill-groups{grid-template-columns:1fr}}
+
+
+/* Portfolio V6.1 */
+
+#projects .software-project-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+}
+
+#projects .software-project-grid .card {
+    min-width: 0;
+}
+
+#projects .software-project-grid .project-cover {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.campus-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 20px 0 28px;
+}
+
+.campus-feature {
+    padding: 20px;
+    border-left: 3px solid var(--accent);
+}
+
+.campus-feature h4 {
+    margin: 0 0 8px;
+    color: var(--accent);
+    font-size: 17px;
+}
+
+.campus-feature p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.screenshot-group {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--soft);
+    padding: 18px;
+    margin: 18px 0;
+}
+
+.screenshot-group summary {
+    cursor: pointer;
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 17px;
+}
+
+.screenshot-group .gallery {
+    margin-top: 18px;
+}
+
+.v4-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.v4-gallery .card {
+    padding: 12px;
+    min-width: 0;
+}
+
+.v4-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 6px;
+    border: 1px solid var(--line);
+}
+
+.v4-gallery figcaption {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.v4-gallery a:hover img {
+    border-color: var(--accent);
+}
+
+@media (max-width: 900px) {
+    #projects .software-project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    #projects .software-project-grid,
+    .campus-feature-grid,
+    .v4-gallery {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+
+/* Portfolio V6.2 */
+
+.career-heading {
+    color: var(--accent);
+    font-size: 23px;
+    margin: 28px 0 18px;
+}
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.education-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 26px;
+}
+
+.education-card h3 {
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.institution-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-height: 65px;
+    margin-bottom: 22px;
+    color: var(--accent);
+    font-weight: 700;
+}
+
+.institution-brand img {
+    width: 70px;
+    height: 65px;
+    object-fit: contain;
+    background: white;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+.institution-brand img[hidden] {
+    display: none;
+}
+
+.institution-name {
+    color: var(--accent);
+    font-weight: 600;
+    margin: 4px 0;
+}
+
+.career-date {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 5px 0 15px;
+}
+
+.grade-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 14px 0;
+}
+
+.grade-item {
+    background: var(--soft);
+    border: 1px solid var(--line);
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.grade-item strong {
+    display: block;
+    font-size: 32px;
+    line-height: 1.3;
+    color: var(--accent);
+}
+
+.grade-item span {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.qualification-project {
+    border-top: 1px solid var(--line);
+    padding-top: 16px;
+    margin: 18px 0;
+}
+
+.qualification-project strong {
+    color: var(--accent);
+}
+
+.education-card > a:last-child {
+    margin-top: auto;
+    padding-top: 10px;
+    font-weight: 600;
+}
+
+.experience-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.experience-card {
+    padding: 26px;
+}
+
+.experience-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.experience-header h3 {
+    margin: 0 0 8px;
+    font-size: 22px;
+}
+
+.career-icon {
+    flex: 0 0 58px;
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: var(--soft);
+    color: var(--accent);
+}
+
+.career-icon svg {
+    width: 30px;
+    height: 30px;
+}
+
+.experience-description {
+    border-top: 1px solid var(--line);
+    margin-top: 14px;
+    padding-top: 8px;
+}
+
+.experience-description .tags span {
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .education-card,
+    .experience-card {
+        padding: 20px;
+    }
+
+    .experience-header {
+        gap: 12px;
+    }
+
+    .career-icon {
+        flex-basis: 44px;
+        width: 44px;
+        height: 44px;
+    }
+
+    .experience-header h3 {
+        font-size: 19px;
+    }
+}
+</style><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Muhafiz e Wattan — Unity software engineering academic project, source code and recovered gameplay." name="description"/><title>DARK: Operation Redemption | Umar Shehzad</title><style>
+/* V6.3 — Muhafiz project only */
+.muhafiz-subsection{margin-top:28px}.muhafiz-category{font-size:18px;margin:0 0 16px;color:var(--accent)}#projects .muhafiz-project-grid{grid-template-columns:minmax(0,1fr);max-width:100%}.muhafiz-project-card{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);column-gap:24px;align-items:start}.muhafiz-project-card .project-cover{grid-column:1;grid-row:1/6;align-self:start}.muhafiz-project-card .cover-note{grid-column:1;grid-row:6}.muhafiz-project-card .eyebrow,.muhafiz-project-card h3,.muhafiz-project-card p,.muhafiz-project-card .tags,.muhafiz-project-card .muhafiz-actions{grid-column:2}.muhafiz-actions{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}.muhafiz-page .project-hero{max-width:850px}.muhafiz-video{width:100%;max-width:850px;display:block;background:#101820;border-radius:10px;border:1px solid var(--line);aspect-ratio:16/9}.muhafiz-page .v4-gallery img{aspect-ratio:16/9;object-fit:contain;background:#101820}.muhafiz-page .muhafiz-concept img{object-fit:contain}.muhafiz-page .muhafiz-docs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.muhafiz-docs .card{min-width:0}.muhafiz-docs h3{margin-top:0}.muhafiz-note{border-left:3px solid var(--accent);background:var(--soft);padding:12px 16px;border-radius:6px;color:var(--muted)}.muhafiz-page .muhafiz-nav{display:flex;gap:10px 18px;flex-wrap:wrap;margin:20px 0}.muhafiz-page .muhafiz-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}.muhafiz-stats .card{padding:16px}.muhafiz-stats strong{display:block;font-size:28px;color:var(--accent);line-height:1.2}.muhafiz-stats small{color:var(--muted)}@media(max-width:650px){.muhafiz-project-card{display:flex!important;flex-direction:column;gap:0}.muhafiz-project-card .project-cover{width:100%}.muhafiz-page .muhafiz-docs{grid-template-columns:1fr}.muhafiz-page .muhafiz-stats{grid-template-columns:1fr}.muhafiz-stats .card{padding:12px}}
+
+.muhafiz-blueprint{max-width:100%}.muhafiz-blueprint h3{margin-top:26px}.muhafiz-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}.muhafiz-flow article{border:1px solid var(--line);background:var(--card);padding:16px;border-radius:8px}.muhafiz-flow strong{display:block;color:var(--accent)}.muhafiz-flow p{margin:7px 0;font-size:14px}.muhafiz-table{overflow:auto}.muhafiz-table table{border-collapse:collapse;width:100%;font-size:14px}.muhafiz-table th,.muhafiz-table td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid var(--line)}.muhafiz-table th{background:var(--soft);color:var(--accent)}.muhafiz-table code{overflow-wrap:anywhere}.muhafiz-doc-icon{display:inline-flex;color:var(--accent);background:var(--soft);border:1px solid var(--line);border-radius:9px;padding:12px;align-items:center;justify-content:center}.muhafiz-doc-icon svg{width:40px;height:40px}.muhafiz-doc-title{color:inherit;text-decoration:none}.muhafiz-doc-title:hover{text-decoration:underline}.muhafiz-sequence{width:100%;height:auto;display:block;background:var(--card);border:1px solid var(--line);border-radius:9px;margin:16px 0;color:var(--accent)}.muhafiz-sequence text{fill:currentColor;font-family:system-ui,sans-serif}.muhafiz-sequence line,.muhafiz-sequence path{stroke:currentColor}.muhafiz-sequence rect{fill:var(--soft);stroke:var(--line)}.muhafiz-blueprint .muhafiz-note{border-left:3px solid var(--accent);padding:12px 16px;background:var(--soft)}.muhafiz-blueprint .tags{margin:12px 0}.muhafiz-blueprint p{max-width:92ch}@media(max-width:700px){.muhafiz-flow{grid-template-columns:1fr}.muhafiz-table th,.muhafiz-table td{padding:9px}.muhafiz-sequence{min-width:540px}.muhafiz-sequence-wrap{overflow:auto}}</style><style>
+.muhafiz-page .muhafiz-docs .card{display:flex;flex-direction:column;align-items:stretch}.muhafiz-page .muhafiz-doc-icon{display:flex;width:100%;height:290px;box-sizing:border-box;padding:12px;background:var(--soft);margin:0 0 15px;overflow:hidden}.muhafiz-page .muhafiz-doc-icon img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;filter:drop-shadow(0 2px 5px rgba(0,0,0,.14));border-radius:2px}.muhafiz-page .muhafiz-doc-icon:hover{border-color:var(--accent)}.muhafiz-docs .muhafiz-actions{margin-top:auto}.muhafiz-docs .eyebrow{margin-bottom:6px}.muhafiz-docs h3{margin:0 0 6px}.muhafiz-docs .card p{flex:1}@media(max-width:650px){.muhafiz-page .muhafiz-doc-icon{height:300px}}
+</style>
+<style>
+/* DARK uses the same document cards and collapsible reader as Muhafiz e Wattan. */
+.muhafiz-page #academic-docs .muhafiz-docs{grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr);align-items:start;gap:16px}
+#academic-docs .muhafiz-docs .card{min-width:0}
+#academic-docs .muhafiz-docs .card p{flex:none;margin:8px 0 14px}
+#academic-docs .muhafiz-doc-icon{height:245px}
+#academic-docs .muhafiz-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:8px}
+#academic-docs .muhafiz-actions .button{margin:0}
+#academic-docs .support-list{list-style:none;margin:10px 0 0;padding:0}
+#academic-docs .support-list li{padding:12px 0;border-top:1px solid var(--line)}
+#academic-docs .support-list a{font-weight:650}
+#academic-docs .support-list small{display:block;font-size:13px;color:var(--muted);line-height:1.5;margin-top:3px}
+#academic-docs .report-reader{margin-top:18px}
+#academic-docs .report-reader iframe{margin-top:16px}
+@media(max-width:700px){.muhafiz-page #academic-docs .muhafiz-docs{grid-template-columns:minmax(0,1fr)}}
+</style></head><body class="muhafiz-page"><header><a href="index.html"><strong>Umar Shehzad</strong></a><nav aria-label="Main navigation"><a href="index.html#research">Research</a><a href="index.html#projects">Projects</a><a href="index.html#education">Education</a><a href="index.html#credentials">Credentials</a><a href="index.html#contact">Contact</a><a href="index.html#skills">Skills</a></nav><button aria-pressed="false" id="theme">Light / dark</button></header><main><p><a href="index.html#projects">← All projects</a></p><div class="eyebrow">Android game development · Recovery and modernization · December 2026</div><h1>DARK: Operation Redemption — Android Tactical FPS</h1><figure class="project-hero"><img alt="DARK main menu" src="assets/dark/Main_Menu.webp"/><figcaption>Actual Samsung Galaxy S22 Ultra capture.</figcaption></figure><div class="tags"><span>Unity 3D</span><span>C#</span><span>Android</span><span>RFPSP</span><span>Control Freak 2</span></div><div class="muhafiz-actions"><a class="button primary" href="https://github.com/OmerShehzad/DARK-Operation-Redemption">View project on GitHub ↗</a><a class="button" href="#trailer">Watch trailer</a><a class="button" href="#academic-docs">Technical documentation</a></div><nav aria-label="Project sections" class="muhafiz-nav"><a href="#trailer">Trailer</a><a href="#overview">Overview</a><a href="#requirements">Requirements</a><a href="#methodology">Development</a><a href="#campaign">Campaign</a><a href="#runtime">Runtime systems</a><a href="#gallery">Screenshots</a><a href="#architecture">Architecture</a><a href="#testing">Testing</a><a href="#source">Source code</a><a href="#academic-docs">Documentation</a></nav>
+<section id="trailer"><h2>Official cinematic gameplay trailer</h2><video class="muhafiz-video" controls="" playsinline="" poster="assets/dark/trailer.jpg" preload="none"><source src="assets/dark/trailer.mp4" type="video/mp4"/></video><p><a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/releases/download/v1.0.0/DARK_Operation_Redemption_Trailer_Pro.mp4">Watch or download original MP4 ↓</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/releases/tag/v1.0.0">Official release v1.0.0 ↗</a></p></section>
+<section class="report-summary" id="overview"><h2>Project overview</h2><p>DARK is a recovered and modernized single-player tactical FPS for Android. The project combines campaign orchestration, mobile input, inherited combat and NPC systems, persistent progression and custom Unity Editor tooling.</p><h3>Technical implementation</h3><div class="campus-feature-grid"><article class="card campus-feature"><h4>Campaign and persistence</h4><p>C# mission coordination, sequential unlocking, completion and PlayerPrefs persistence.</p></article><article class="card campus-feature"><h4>Mobile interface and controls</h4><p>Main menu, mission selection, tactical HUD, weapon inventory, timer and touch interaction.</p></article><article class="card campus-feature"><h4>NPC behaviour and difficulty</h4><p>Configurable rule-based enemy behaviour through integration with inherited FPS systems.</p></article><article class="card campus-feature"><h4>Development automation</h4><p>Seven selected Unity Editor tools for interface generation, asset preparation and collision correction.</p></article></div><div class="muhafiz-stats"><div class="card"><strong>5</strong><small>Campaign missions</small></div><div class="card"><strong>29</strong><small>Selected C# scripts</small></div><div class="card"><strong>7</strong><small>Unity Editor tools</small></div></div><h3>Engineering objective and scope</h3><p>Restore a legacy Unity project, modernize its interface, resolve environmental collision issues and document the Android deployment process.</p><h3>Evidence and provenance</h3><p>The technical report distinguishes inspected source code, Android device observations, reported development history and proposed improvements. RFPSP and Control Freak 2 are inherited frameworks rather than original implementations.</p></section>
+<section class="muhafiz-blueprint" id="requirements"><h2>Requirements engineering</h2><div class="muhafiz-table"><table><thead><tr><th>Requirement</th><th>Design response</th><th>Evidence / status</th></tr></thead><tbody><tr><td>Campaign progression</td><td>Sequential unlocks and persistent completion</td><td>Campaign scripts; progression observed</td></tr><tr><td>Mobile interaction</td><td>Touch controls, tactical HUD and inventory</td><td>Android device captures</td></tr><tr><td>Difficulty</td><td>Easy, Normal and Expert configuration</td><td>Difficulty manager and settings interface; comparative performance not established</td></tr><tr><td>Environment</td><td>Selective collision correction</td><td>Recovery observations and Editor tool</td></tr></tbody></table></div></section>
+<section id="methodology"><h2>Development methodology</h2><div class="muhafiz-flow"><article><strong>01 · Recover</strong><p>Unity 2017 project and scene dependencies.</p></article><article><strong>02 · Modernize</strong><p>Menus, HUD, campaign state and development automation.</p></article><article><strong>03 · Validate</strong><p>Android build, device demonstration and technical documentation.</p></article></div><h3>Technology stack and responsibilities</h3><div class="muhafiz-table"><table><thead><tr><th>Technology</th><th>Project responsibility</th></tr></thead><tbody><tr><td>Unity 3D / C#</td><td>Component-based application and gameplay implementation</td></tr><tr><td>RFPSP / Control Freak 2</td><td>Inherited FPS systems and mobile touch input</td></tr><tr><td>Unity UI / UnityEditor</td><td>Runtime interfaces and custom Editor automation</td></tr><tr><td>PlayerPrefs</td><td>Campaign and settings persistence</td></tr><tr><td>Android SDK / NDK / ADB</td><td>Android build and device deployment workflow</td></tr><tr><td>Git / GitHub</td><td>Source archive, version control and engineering documentation</td></tr></tbody></table></div><p>Recovery environment: Unity 2017.4.38f1. The public source selection requires the original scene and framework dependencies to build.</p><h3>Development and integration techniques</h3><div class="muhafiz-table"><table><thead><tr><th>Technique</th><th>Application</th></tr></thead><tbody><tr><td>Component-based design and object-oriented C#</td><td>Separate campaign, difficulty, menu and HUD responsibilities.</td></tr><tr><td>Event-driven interface and local persistence</td><td>Button listeners, scene navigation, mission selection and PlayerPrefs.</td></tr><tr><td>Iterative legacy modernization</td><td>Recover the existing scene dependencies, refine interfaces and correct collision issues without replacing the original game framework.</td></tr><tr><td>Editor automation</td><td>Generate and refine menu, HUD, mission thumbnails and supporting authoring workflows.</td></tr><tr><td>Device-based validation</td><td>Deploy to Android and inspect the recovered interface and gameplay on a Samsung Galaxy S22 Ultra.</td></tr></tbody></table></div><p>Build documentation records IL2CPP and Android deployment settings; final project settings were not independently verified in the technical report.</p></section>
+<section id="campaign"><h2>Campaign and gameplay systems</h2><div class="muhafiz-table"><table><thead><tr><th>Mission</th><th>Objective</th></tr></thead><tbody><tr><td>01 — The Mysterious Man</td><td>Locate the mysterious man and follow instructions.</td></tr><tr><td>02 — Enemy Territory</td><td>Eliminate enemies and meet the contact.</td></tr><tr><td>03 — Finding Father</td><td>Eliminate enemies and locate the father.</td></tr><tr><td>04 — Eliminate the Threat</td><td>Eliminate designated enemies.</td></tr><tr><td>05 — The Civilian</td><td>Eliminate enemies and locate the civilian.</td></tr></tbody></table></div><p>Nine selectable weapons and three difficulty settings; combat and navigation are integrated with inherited gameplay frameworks.</p><h3>Mission environment gallery</h3><p>Environment reference images from the project; distinct from the Android device captures below.</p><div class="grid gallery v4-gallery"><figure><img alt="Mission 1 environment" loading="lazy" src="assets/dark/mission-1.webp"/><figcaption>Mission 01</figcaption></figure><figure><img alt="Mission 2 environment" loading="lazy" src="assets/dark/mission-2.webp"/><figcaption>Mission 02</figcaption></figure><figure><img alt="Mission 3 environment" loading="lazy" src="assets/dark/mission-3.webp"/><figcaption>Mission 03</figcaption></figure><figure><img alt="Mission 4 environment" loading="lazy" src="assets/dark/mission-4.webp"/><figcaption>Mission 04</figcaption></figure><figure><img alt="Mission 5 environment" loading="lazy" src="assets/dark/mission-5.webp"/><figcaption>Mission 05</figcaption></figure></div></section>
+<section id="runtime"><h2>Runtime systems and integration</h2><h3>Application lifecycle</h3><div class="muhafiz-flow"><article><strong>Main menu</strong><p>Select difficulty and enter the mission interface.</p></article><article><strong>Mission selection</strong><p>Check the recorded unlock state and select an available mission.</p></article><article><strong>Gameplay scene</strong><p>Initialize the selected stage and mission objectives.</p></article><article><strong>Mission completion</strong><p>Persist valid progress and return to mission selection.</p></article></div><p>Scene transitions and mission state are coordinated through existing scene navigation and project-specific controllers. The recorded campaign uses Main Menu, LevelSelection and Game Play scenes.</p><h3>Gameplay and interface responsibilities</h3><div class="muhafiz-table"><table><thead><tr><th>Subsystem</th><th>Implementation and integration</th></tr></thead><tbody><tr><td>Campaign state</td><td>DarkCampaignProgress and Level1Controller coordinate mission selection, objectives and sequential completion.</td></tr><tr><td>Mobile input</td><td>Inherited Control Freak 2 and FPS framework input integrate with the Android interface.</td></tr><tr><td>HUD, inventory and timer</td><td>Custom interface scripts present health, ammunition, selection and elapsed gameplay time.</td></tr><tr><td>NPC AI and difficulty</td><td>DarkDifficultyManager integrates with inherited rule-based NPC behaviour; comparative difficulty performance was not established.</td></tr><tr><td>Collision and environment</td><td>Selective collision correction and Editor assistance support scene recovery.</td></tr></tbody></table></div><h3>Persistence and state transitions</h3><div class="muhafiz-flow"><article><strong>Select</strong><p>Load an available mission.</p></article><article><strong>Run or pause</strong><p>Maintain the active mission state; pause and resume through the interface.</p></article><article><strong>Complete</strong><p>Record valid campaign progression.</p></article><article><strong>Return</strong><p>Reflect persisted progress in the selection screen.</p></article></div><p>Persistence is device-local through PlayerPrefs, not a cloud account or online database. Full scene and prefab dependencies are excluded from the public source archive.</p></section><section id="gallery"><h2>Android gameplay and interface gallery</h2><p>Actual device captures, not reconstructed concept illustrations.</p><div class="grid gallery v4-gallery"><figure><img alt="Main Menu" src="assets/dark/Main_Menu.webp"/><figcaption>Main Menu</figcaption></figure><figure><img alt="Difficulty Settings" src="assets/dark/Difficulty_Settings.webp"/><figcaption>Difficulty Settings</figcaption></figure><figure><img alt="Mission Selection" src="assets/dark/Mission_Selection.webp"/><figcaption>Mission Selection</figcaption></figure><figure><img alt="Pause Menu" src="assets/dark/Pause_Menu.webp"/><figcaption>Pause Menu</figcaption></figure><figure><img alt="Exit Confirmation" src="assets/dark/Exit_Confirmation.webp"/><figcaption>Exit Confirmation</figcaption></figure><figure><img alt="Weapon Inventory" src="assets/dark/Weapon_Inventory.webp"/><figcaption>Weapon Inventory</figcaption></figure><figure><img alt="Mission 03 Gameplay" src="assets/dark/Mission_03_Gameplay.webp"/><figcaption>Mission 03 Gameplay</figcaption></figure></div></section>
+<section id="architecture"><h2>System architecture</h2><div class="muhafiz-flow"><article><strong>Presentation</strong><p>Menus, HUD, mission selection</p></article><article><strong>Game coordination</strong><p>Mission controllers, triggers, difficulty</p></article><article><strong>Persistence &amp; integration</strong><p>PlayerPrefs, inherited NPC and combat systems</p></article></div><p><a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Documentation/Architecture/README.md">Detailed architecture diagrams ↗</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Documentation/Architecture/AI_Integration.md">AI and combat integration ↗</a></p><h3>Logical component responsibilities</h3><div class="muhafiz-table"><table><thead><tr><th>Component</th><th>Responsibility</th></tr></thead><tbody><tr><td>DarkMainMenuUI / DarkMissionSelectionUI</td><td>Menu navigation, setting selection and campaign interface.</td></tr><tr><td>Level1Controller / mission triggers</td><td>Stage initialization, objectives and event coordination.</td></tr><tr><td>DarkCampaignProgress / DarkDifficultyManager</td><td>Persistent progress and difficulty configuration.</td></tr><tr><td>DarkHUDController / DarkElapsedTimer</td><td>Gameplay feedback and elapsed-time presentation.</td></tr><tr><td>RFPSP / Control Freak 2</td><td>Inherited FPS and touch-input systems.</td></tr><tr><td>Custom Unity Editor tools</td><td>Development-time interface generation and asset or collision tooling.</td></tr></tbody></table></div><p>This is a source-informed conceptual architecture, not an independently generated runtime dependency graph.</p></section>
+<section id="testing"><h2>Testing, validation and engineering outcomes</h2><p>Samsung Galaxy S22 Ultra captures demonstrate menus, settings, campaign state, inventory and gameplay. Exhaustive regression coverage, comparative AI performance and compatibility across all Android devices are not established.</p><a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Documentation/Testing/Testing_Summary.md">Read testing summary ↗</a><h3>Validation evidence and limitations</h3><div class="muhafiz-table"><table><thead><tr><th>Area</th><th>Evidence / status</th></tr></thead><tbody><tr><td>Menu and settings</td><td>Main menu, difficulty settings and exit confirmation shown in actual device captures.</td></tr><tr><td>Mission selection</td><td>Mission selection interface and reported progression persistence.</td></tr><tr><td>Gameplay feedback</td><td>Weapon inventory and mission gameplay captures from the Android demonstration.</td></tr><tr><td>Pause interface</td><td>Pause menu shown in device captures.</td></tr><tr><td>Regression and compatibility</td><td>No exhaustive regression coverage, multi-device compatibility or comparative NPC performance study established.</td></tr></tbody></table></div><h3>Maintenance considerations</h3><p>Future engineering work could verify restart and failure transitions, expand regression coverage and document compatibility across additional devices. These are recommendations, not completed work.</p></section>
+<section id="source"><h2>Source code and recovery</h2><p>29 selected C# scripts across seven functional modules. The collection is a technical reference, not a standalone buildable Unity project.</p><div class="muhafiz-actions"><a class="button primary" href="https://github.com/OmerShehzad/DARK-Operation-Redemption/tree/main/Source">Browse C# source ↗</a><a class="button" href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/README.md">Script documentation ↗</a></div><h3>Source-code index</h3><div class="muhafiz-table"><table><thead><tr><th>Module</th><th>Selected source files</th></tr></thead><tbody><tr><td>Campaign</td><td><a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Campaign/DarkCampaignProgress.cs">DarkCampaignProgress.cs</a></td></tr><tr><td>Difficulty</td><td><a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Difficulty/DarkDifficultyManager.cs">DarkDifficultyManager.cs</a></td></tr><tr><td>Editor</td><td><a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Editor/DarkHUDBuilder.cs">DarkHUDBuilder.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Editor/DarkHUDVisualUpgrade.cs">DarkHUDVisualUpgrade.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Editor/DarkMainMenuBuilder.cs">DarkMainMenuBuilder.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Editor/DarkMissionSelectionBuilder.cs">DarkMissionSelectionBuilder.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Editor/DarkTacticalHUDUpgrade.cs">DarkTacticalHUDUpgrade.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Editor/DarkWeaponIconGenerator.cs">DarkWeaponIconGenerator.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Editor/Stage2FoliageColliderFix.cs">Stage2FoliageColliderFix.cs</a></td></tr><tr><td>Gameplay</td><td><a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Gameplay/DarkElapsedTimer.cs">DarkElapsedTimer.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Gameplay/DarkMissionScreenshotCapture.cs">DarkMissionScreenshotCapture.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Gameplay/TimeCounter.cs">TimeCounter.cs</a></td></tr><tr><td>Interface</td><td><a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Interface/DarkHUDController.cs">DarkHUDController.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Interface/DarkHUDFinalRefinement.cs">DarkHUDFinalRefinement.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Interface/DarkHUDTacticalFrames.cs">DarkHUDTacticalFrames.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Interface/DarkMainMenuUI.cs">DarkMainMenuUI.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Interface/DarkMissionSelectionUI.cs">DarkMissionSelectionUI.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Interface/HealthBar.cs">HealthBar.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Interface/MenuController.cs">MenuController.cs</a></td></tr><tr><td>MissionControllers</td><td><a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/MissionControllers/Level1Controller.cs">Level1Controller.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/MissionControllers/LevelSelectionController.cs">LevelSelectionController.cs</a></td></tr><tr><td>Triggers</td><td><a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Triggers/EndingTrigger.cs">EndingTrigger.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Triggers/l4trigger.cs">l4trigger.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Triggers/level1pickup.cs">level1pickup.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Triggers/Level1Trigger.cs">Level1Trigger.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Triggers/trigger5.cs">trigger5.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Triggers/TriggerL2.cs">TriggerL2.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Triggers/triggerl3.cs">triggerl3.cs</a> · <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Source/Triggers/TriggerL4.cs">TriggerL4.cs</a></td></tr></tbody></table></div></section>
+<section class="full-report" id="academic-docs"><h2>Technical documentation</h2><p>Project report and supporting engineering documents.</p><div class="muhafiz-docs"><article class="card"><a aria-label="Open technical project report PDF" class="muhafiz-doc-icon" href="assets/dark/technical-report.pdf" target="_blank" rel="noopener"><img alt="Technical project report cover" loading="lazy" src="assets/dark/report-cover.png"/></a><div class="eyebrow">Technical PDF · 63 pages</div><h3><a class="muhafiz-doc-title" href="assets/dark/technical-report.pdf" target="_blank" rel="noopener">Project report</a></h3><p>Requirements, architecture, implementation, recovery and validation.</p><div class="muhafiz-actions"><a class="button" href="assets/dark/technical-report.pdf" target="_blank" rel="noopener">View PDF ↗</a><a download="DARK_Operation_Redemption_Technical_Project_Report.pdf" href="assets/dark/technical-report.pdf">Download ↓</a></div></article><article class="card"><h3>Supporting documentation</h3><ul class="support-list"><li><a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Documentation/Architecture/README.md" target="_blank" rel="noopener">System architecture ↗</a><small>Subsystem structure and campaign progression diagrams.</small></li><li><a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Documentation/Architecture/AI_Integration.md" target="_blank" rel="noopener">AI and combat integration ↗</a><small>Difficulty configuration and inherited NPC system integration.</small></li><li><a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Documentation/Testing/Testing_Summary.md" target="_blank" rel="noopener">Testing summary ↗</a><small>Device demonstration evidence and validation limitations.</small></li><li><a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/Builds/README.md" target="_blank" rel="noopener">Android build notes ↗</a><small>Build environment, deployment and distribution scope.</small></li><li><a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Changelog ↗</a><small>Recovery milestones and repository publication history.</small></li></ul></article></div><details class="screenshot-group report-reader"><summary>Read the project report inline</summary><iframe class="report-frame" loading="lazy" src="assets/dark/technical-report.pdf#view=FitH" title="DARK technical project report"></iframe><p>Use View PDF if the embedded viewer is unavailable.</p></details></section><section class="featured"><h2>Explore the complete project</h2><a class="button primary" href="https://github.com/OmerShehzad/DARK-Operation-Redemption">GitHub repository ↗</a><p>Third-party frameworks and complete Unity assets are excluded from distribution. <a href="https://github.com/OmerShehzad/DARK-Operation-Redemption/blob/main/THIRD_PARTY_NOTICES.md">Third-party notices ↗</a></p></section><div class="project-return" style="display:flex;justify-content:center;padding:24px 0 8px"><a class="button" href="index.html#projects">← All projects</a></div></main><footer>Umar Shehzad · Academic &amp; research portfolio</footer><script>const b=document.querySelector('#theme');try{if(localStorage.getItem('theme')==='dark')document.body.classList.add('dark')}catch(e){}function sync(){b.setAttribute('aria-pressed',document.body.classList.contains('dark'));}sync();b.addEventListener('click',()=>{document.body.classList.toggle('dark');sync();try{localStorage.setItem('theme',document.body.classList.contains('dark')?'dark':'light')}catch(e){}});</script></body></html>
